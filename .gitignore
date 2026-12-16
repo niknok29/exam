@@ -1,0 +1,9 @@
+
+references/
+.venv/
+.env
+__pycache__/
+instance/
+*.sqlite3
+*.csv
+test-artifacts/
